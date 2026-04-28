@@ -14,13 +14,12 @@
     </properties>
 
     <dependencies>
-        <!--<dependency>
+        <dependency>
             <groupId>ch.qos.logback</groupId>
             <artifactId>logback-classic</artifactId>
             <version>1.4.11</version>
-            &lt;!&ndash;<version>9.9.9</version>: Version không tồn tại&ndash;&gt;
-        </dependency>-->
-        <!--Tạo lỗi thiếu logback-->
+            <!--<version>9.9.9</version>: Version không tồn tại;-->
+        </dependency>
         <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter</artifactId>
