@@ -3,9 +3,9 @@ name: Java CI with Maven
 # 1. Kích hoạt (Trigger) khi có push hoặc pull request vào nhánh main
 on:
   push:
-    branches: [ "master" ]
+    branches: [ "main" ]
   pull_request:
-    branches: [ "master" ]
+    branches: [ "main" ]
 
 jobs:
   build:
