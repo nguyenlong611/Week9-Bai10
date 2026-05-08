@@ -13,8 +13,6 @@ jobs:
 
     steps:
       # 2. Bước lấy code từ GitHub về máy ảo
-      - uses: actions/checkout@v4
-
       # 3. Cài đặt Java (Chọn bản 17 hoặc bản bạn đang dùng trong pom.xml)
       - name: Set up JDK 17
         uses: actions/setup-java@v4
