@@ -17,8 +17,8 @@
         <dependency>
             <groupId>ch.qos.logback</groupId>
             <artifactId>logback-classic</artifactId>
-            <version>1.4.11</version>
-            <!--<version>9.9.9</version>: Version không tồn tại;-->
+            <version>9.9.9</version>
+            <!--<version>1.4.11</version>: Version dung;-->
         </dependency>
         <dependency>
             <groupId>org.junit.jupiter</groupId>
